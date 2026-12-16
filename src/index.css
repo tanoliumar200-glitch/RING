@@ -1,0 +1,87 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  html[lang="ur"] body {
+    font-family: "Noto Nastaliq Urdu", "Plus Jakarta Sans", sans-serif;
+    line-height: 2.05;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Outfit", "Plus Jakarta Sans", sans-serif;
+  }
+
+  html[lang="ur"] h1,
+  html[lang="ur"] h2,
+  html[lang="ur"] h3,
+  html[lang="ur"] .font-display {
+    font-family: "Noto Nastaliq Urdu", "Outfit", sans-serif;
+  }
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-editorial {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+html[lang="ur"] .font-editorial {
+  font-family: "Noto Nastaliq Urdu", "Playfair Display", serif;
+  line-height: 2.15;
+}
+
+@keyframes ringOrbitSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ringOrbitReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes ringFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-ring-orbit {
+  animation: ringOrbitSlow 24s linear infinite;
+}
+
+.animate-ring-orbit-reverse {
+  animation: ringOrbitReverse 18s linear infinite;
+}
+
+.animate-ring-enter {
+  animation: ringFadeUp 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ring-orbit,
+  .animate-ring-orbit-reverse,
+  .animate-ring-enter {
+    animation: none !important;
+  }
+}

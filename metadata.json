@@ -1,0 +1,6 @@
+{
+  "name": "RING — Smart Market Directory & Trust Layer",
+  "description": "Mobile-first civic trust directory and merit-ranked marketplace guide for Pakistani urban bazaars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
